@@ -1,6 +1,6 @@
 # Perm Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 25 versions, from 2026-01-28 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region59>
+Законы 2026 · 26 versions, from 2026-01-28 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region59>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -20,6 +20,7 @@
 | Закон № 21-ПК | [21-pk.md](21-pk.md) | 1 | 2026-11-16 |
 | Закон № 22-ПК | [22-pk.md](22-pk.md) | 1 | 2026-11-16 |
 | Закон № 23-ПК | [23-pk.md](23-pk.md) | 1 | 2026-11-16 |
+| Закон № 24-ПК | [24-pk.md](24-pk.md) | 1 | 2026-12-02 |
 | Закон № 3-ПК | [3-pk.md](3-pk.md) | 1 | 2026-11-12 |
 | Закон № 4-ПК | [4-pk.md](4-pk.md) | 1 | 2026-11-16 |
 | Закон № 43-ПК | [43-pk.md](43-pk.md) | 1 | 2026-11-27 |
