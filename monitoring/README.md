@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Perm Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-03 05:48 UTC, Perm Krai: Official Internet Portal of Legal Information (region59): 11 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-04 05:50 UTC, Perm Krai: Official Internet Portal of Legal Information (region59): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Perm Krai: Official Internet Portal of Legal Information (region59)](http://publication.pravo.gov.ru/documents/block/region59) | `zakony-<year>/` | daily | 2026-12-03 05:48 UTC | changes found | watched |
+| [Perm Krai: Official Internet Portal of Legal Information (region59)](http://publication.pravo.gov.ru/documents/block/region59) | `zakony-<year>/` | daily | 2026-12-04 05:50 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 05:49](checks/2026-12.md#ru-pravo-perm-20261204t054950z) | pravo-perm | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:48](checks/2026-12.md#ru-pravo-perm-20261203t054804z) | pravo-perm | 11 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-perm-law/compare/006d28e88037...3c61ce812330) |
 | [2026-12-02 05:50](checks/2026-12.md#ru-pravo-perm-20261202t055035z) | pravo-perm | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 05:58](checks/2026-12.md#ru-pravo-perm-20261201t055837z) | pravo-perm | 11 | 0 | 0 | 0 | 0 (0) | no change | — |

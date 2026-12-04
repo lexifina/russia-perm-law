@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Perm Krai: Official Internet Portal of Legal Information (region59) · `russia/perm/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-03 05:48 UTC**.
-- Acts held here: 1 571; current at the source: 1 571; changed at the source since the version held here: 1; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-04 05:50 UTC**.
+- Acts held here: 1 572; current at the source: 1 572; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
