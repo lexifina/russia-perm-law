@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:48Z",
+ "generated": "2026-12-10T01:07:37Z",
  "latest": {
   "pravo-perm|russia/perm/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1572,
     "source_in_scope": 1572
    },
-   "check_id": "ru-pravo-perm-20261209T154553Z",
+   "check_id": "ru-pravo-perm-20261210T003729Z",
    "commits": null,
    "corpus": "russia/perm/acts",
    "error": null,
-   "finished": "2026-12-09T15:46:31Z",
+   "finished": "2026-12-10T00:38:09Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region59: 1572 law-type documents listed (every page read); 1572 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1572 law-type documents in block region59; newest published 2026-12-02",
    "source": "pravo-perm",
-   "started": "2026-12-09T15:45:53Z",
+   "started": "2026-12-10T00:37:29Z",
    "unexplained": 0,
    "update": {
     "parts": []
