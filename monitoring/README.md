@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Perm Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-12 15:05 UTC, Perm Krai: Official Internet Portal of Legal Information (region59): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-13 15:05 UTC, Perm Krai: Official Internet Portal of Legal Information (region59): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-13 15:05](checks/2026-12.md#ru-pravo-perm-20261213t150535z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-13 14:05](checks/2026-12.md#ru-pravo-perm-20261213t140544z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-13 13:05](checks/2026-12.md#ru-pravo-perm-20261213t130540z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-13 12:05](checks/2026-12.md#ru-pravo-perm-20261213t120537z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-13 05:11](checks/2026-12.md#ru-pravo-perm-20261213t051119z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-12 15:05](checks/2026-12.md#ru-pravo-perm-20261212t150515z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-12 14:05](checks/2026-12.md#ru-pravo-perm-20261212t140516z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-12 13:05](checks/2026-12.md#ru-pravo-perm-20261212t130519z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
