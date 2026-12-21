@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Perm Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 16:50 UTC, Perm Krai: Official Internet Portal of Legal Information (region59): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:05 UTC, Perm Krai: Official Internet Portal of Legal Information (region59): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:05](checks/2026-12.md#ru-pravo-perm-20261221t150539z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 14:05](checks/2026-12.md#ru-pravo-perm-20261221t140543z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 13:05](checks/2026-12.md#ru-pravo-perm-20261221t130538z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 12:05](checks/2026-12.md#ru-pravo-perm-20261221t120540z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 11:05](checks/2026-12.md#ru-pravo-perm-20261221t110537z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 10:05](checks/2026-12.md#ru-pravo-perm-20261221t100538z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 09:05](checks/2026-12.md#ru-pravo-perm-20261221t090546z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 08:05](checks/2026-12.md#ru-pravo-perm-20261221t080542z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 05:11](checks/2026-12.md#ru-pravo-perm-20261221t051146z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 16:49](checks/2026-12.md#ru-pravo-perm-20261220t164957z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 12:16](checks/2026-12.md#ru-pravo-perm-20261220t121659z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 09:05](checks/2026-12.md#ru-pravo-perm-20261220t090512z) | pravo-perm | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
